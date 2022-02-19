@@ -1,6 +1,6 @@
 <HTML>
-<Form>
-<Input type="text" placeholder="name">
-<Input type="submit">
-</Form>
+<form>
+<input type="text" placeholder="name">
+<input type="submit">
+</form>
 </HTML>
